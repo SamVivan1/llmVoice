@@ -1,0 +1,6 @@
+pyttsx3
+SpeechRecognition
+playsound
+google-genai
+python-dotenv
+pyaudio

@@ -1,0 +1,13 @@
+services:
+  jarvis:
+    build: .
+    container_name: jarvis-ai
+    restart: unless-stopped
+    environment:
+      - GOOGLE_API_KEY=AIzaSyBQi7P1Q0WE4eDWfqX23_zGl90fCSkRhKc
+    devices:
+      - "/dev/snd:/dev/snd" # agar container bisa akses mikrofon & speaker
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
